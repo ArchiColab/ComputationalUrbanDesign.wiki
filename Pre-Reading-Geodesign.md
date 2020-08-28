@@ -1,0 +1,2 @@
+https://worldlandscapearchitect.com/geodesign-concept-and-its-solution-platform-for-urban-design-and-landscape-architecture-nadia-amoroso/#.X0jd-8j7RPY
+https://land8.com/harnessing-the-power-of-geodesign-an-interview-with-nadia-amoroso/
